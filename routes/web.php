@@ -37,7 +37,7 @@ Route::get('product/details',[FrontendViewController::class,'ProductDetails'])->
     //Office Address Controller
     Route::controller(OfficeAddressController::class)->group(function () {
         Route::get('add/office/address', 'AddOfficeAddress')->name('add.office.address');
-        Route::get('all/office/address', 'AllUOfficeAddress')->name('all.office.address');
+        Route::get('all/office/address', 'AllOfficeAddress')->name('all.office.address');
         Route::get('edit/office/address', 'EditOfficeAddress')->name('edit.office.address');
         Route::get('delete/office/address', 'DeleteOfficeAddress')->name('delete.office.address');
     });
@@ -54,6 +54,9 @@ Route::get('product/details',[FrontendViewController::class,'ProductDetails'])->
         Route::get('all/service', 'AllService')->name('all.service');
         Route::get('edit/service', 'EditService')->name('edit.service');
         Route::get('delete/service', 'DeleteService')->name('delete.service');
+
+        Route::get('add/offer', 'AddOffer')->name('add.offer');
+        Route::get('all/offer', 'AllOffer')->name('all.offer');
     });
     //Client Controller
     Route::controller(ClientController::class)->group(function () {
@@ -89,15 +92,17 @@ Route::get('product/details',[FrontendViewController::class,'ProductDetails'])->
         Route::get('add/mission/vision', 'AddMissionVision')->name('add.mission.vision');
         Route::get('all/mission/vision', 'AllMissionVision')->name('all.mission.vision');
         Route::get('edit/mission/vision', 'EditMissionVision')->name('edit.mission.vision');
-        Route::get('update/mission/vision', 'EditMissionVision')->name('update.mission.vision');
+        Route::get('update/mission/vision', 'UpdateMissionVision')->name('update.mission.vision');
         Route::get('delete/mission/vision', 'DeleteMissionVision')->name('delete.mission.vision');
     });
     //Choose Setup Controller
     Route::controller(ChooseSetupController::class)->group(function () {
+        Route::get('add/category', 'AddCategory')->name('add.category');
         Route::get('add/choose/setup', 'AddChooseSetup')->name('add.choose.setup');
         Route::get('all/choose/setup', 'AllChooseSetup')->name('all.choose.setup');
+        Route::get('all/category', 'AllCategory')->name('all.category');
         Route::get('edit/choose/setup', 'EditChooseSetup')->name('edit.choose.setup');
-        Route::get('update/choose/setup', 'EditChooseSetup')->name('update.choose.setup');
+        Route::get('update/choose/setup', 'UpdateChooseSetup')->name('update.choose.setup');
         Route::get('delete/choose/setup', 'DeleteChooseSetup')->name('delete.choose.setup');
     });
     //ContactUs Controller
@@ -105,7 +110,7 @@ Route::get('product/details',[FrontendViewController::class,'ProductDetails'])->
         Route::get('add/contact/us', 'AddContactUs')->name('add.contact.us');
         Route::get('all/contact/us', 'AllContactUs')->name('all.contact.us');
         Route::get('edit/contact/us', 'EditContactUs')->name('edit.contact.us');
-        Route::get('update/contact/us', 'EditContactUs')->name('update.contact.us');
+        Route::get('update/contact/us', 'UpdateContactUs')->name('update.contact.us');
         Route::get('delete/contact/us', 'DeleteContactUs')->name('delete.contact.us');
     });
     //Social Media Controller
@@ -113,12 +118,12 @@ Route::get('product/details',[FrontendViewController::class,'ProductDetails'])->
         Route::get('add/social/media', 'AddSocialMedia')->name('add.social.media');
         Route::get('all/social/media', 'AllSocialMedia')->name('all.social.media');
         Route::get('edit/social/media', 'EditSocialMedia')->name('edit.social.media');
-        Route::get('update/social/media', 'EditSocialMedia')->name('update.social.media');
+        Route::get('update/social/media', 'UpdateSocialMedia')->name('update.social.media');
         Route::get('delete/social/media', 'DeleteSocialMedia')->name('delete.social.media');
     });
     //Settings Controller
     Route::controller(SettingsController::class)->group(function () {
-        Route::get('update/social/media', 'EditSocialMedia')->name('update.social.media');
+        Route::get('update/settings', 'UpdateSettings')->name('update.settings');
     });
 
     //Admin
