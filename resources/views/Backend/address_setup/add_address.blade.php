@@ -30,29 +30,77 @@
 
 										<div class="row mb-3">
 											<div class="col-sm-3">
-												<h6 class="mb-0">Brand Name</h6>
+												<h6 class="mb-0">Office Name</h6>
 											</div>
 											<div class="form-group col-sm-9 text-secondary">
-												<input type="text" class="form-control" name="brand_name" />
+												<input type="text" class="form-control" name="office_name" />
 											</div>
 										</div>
 
 										<div class="row mb-3">
 											<div class="col-sm-3">
-												<h6 class="mb-0">Brand Image</h6>
+												<h6 class="mb-0">Office Address</h6>
 											</div>
-											<div class="col-sm-9 text-secondary">
-												<input type="file" class="form-control" name="brand_image" id="image"/>
+											<div class="form-group col-sm-9 text-secondary">
+												<input type="text" class="form-control" name="office_address" />
 											</div>
 										</div>
+
 										<div class="row mb-3">
 											<div class="col-sm-3">
-												<h6 class="mb-0"></h6>
+												<h6 class="mb-0">Email Address</h6>
 											</div>
-											<div class="col-sm-9 text-secondary">
-												<img id="showImage" src="{{ url('upload/no_image.jpg') }}" alt="Admin" style="width: 100px; hight:100px;">
+											<div class="form-group col-sm-9 text-secondary">
+												<input type="email" class="form-control" name="email_address" />
 											</div>
 										</div>
+
+										<div class="row mb-3">
+											<div class="col-sm-3">
+												<h6 class="mb-0">Phone Number</h6>
+											</div>
+											<div class="form-group col-sm-9 text-secondary">
+												<input type="number" class="form-control" name="phone_number" />
+											</div>
+										</div>
+
+										<div class="row mb-3">
+											<div class="col-sm-3">
+												<h6 class="mb-0">Map</h6>
+											</div>
+											<div class="form-group col-sm-9 text-secondary">
+												<input type="text" class="form-control" name="map" />
+											</div>
+										</div>
+
+
+										<div class="row mb-3">
+											<div class="col-sm-3">
+												<h6 class="mb-0">Days</h6>
+											</div>
+											<div class="form-group col-sm-9 text-secondary">
+												<input type="text" class="form-control" name="days" />
+											</div>
+										</div>
+
+										<div class="row mb-3">
+											<div class="col-sm-3">
+												<h6 class="mb-0">Start Time</h6>
+											</div>
+											<div class="form-group col-sm-9 text-secondary">
+												<input type="text" class="form-control" name="start_time" />
+											</div>
+										</div>
+
+										<div class="row mb-3">
+											<div class="col-sm-3">
+												<h6 class="mb-0">End Time</h6>
+											</div>
+											<div class="form-group col-sm-9 text-secondary">
+												<input type="text" class="form-control" name="end_time" />
+											</div>
+										</div>
+
 										<div class="row">
 											<div class="col-sm-3"></div>
 											<div class="col-sm-9 text-secondary">

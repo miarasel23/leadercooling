@@ -30,19 +30,10 @@
 
 										<div class="row mb-3">
 											<div class="col-sm-3">
-												<h6 class="mb-0">Brand Name</h6>
-											</div>
-											<div class="form-group col-sm-9 text-secondary">
-												<input type="text" class="form-control" name="brand_name" />
-											</div>
-										</div>
-
-										<div class="row mb-3">
-											<div class="col-sm-3">
-												<h6 class="mb-0">Brand Image</h6>
+												<h6 class="mb-0">Image</h6>
 											</div>
 											<div class="col-sm-9 text-secondary">
-												<input type="file" class="form-control" name="brand_image" id="image"/>
+												<input type="file" class="form-control" name="slider_image" id="image"/>
 											</div>
 										</div>
 										<div class="row mb-3">
@@ -50,7 +41,7 @@
 												<h6 class="mb-0"></h6>
 											</div>
 											<div class="col-sm-9 text-secondary">
-												<img id="showImage" src="{{ url('upload/no_image.jpg') }}" alt="Admin" style="width: 100px; hight:100px;">
+												<img id="showImage" src="{{ url('upload/no_image.jpg') }}" alt="slider_image" style="width: 100px; hight:100px;">
 											</div>
 										</div>
 										<div class="row">
@@ -87,13 +78,13 @@
             $(document).ready(function(){
                 $('#myForm').validate({
                     rules:{
-                        brand_name:{
+                        slider_image:{
                             required:true,
                         },
                     },
                     messages:{
-                        brand_name:{
-                            required:'Please Enter Brand Name',
+                        slider_image:{
+                            required:'Please Enter Slider Image',
                         },
                     },
                     errorElement:'span',

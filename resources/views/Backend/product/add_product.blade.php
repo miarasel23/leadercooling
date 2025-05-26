@@ -30,19 +30,19 @@
 
 										<div class="row mb-3">
 											<div class="col-sm-3">
-												<h6 class="mb-0">Brand Name</h6>
+												<h6 class="mb-0">Product Name</h6>
 											</div>
 											<div class="form-group col-sm-9 text-secondary">
-												<input type="text" class="form-control" name="brand_name" />
+												<input type="text" class="form-control" name="product_name" />
 											</div>
 										</div>
 
 										<div class="row mb-3">
 											<div class="col-sm-3">
-												<h6 class="mb-0">Brand Image</h6>
+												<h6 class="mb-0">Product Image</h6>
 											</div>
 											<div class="col-sm-9 text-secondary">
-												<input type="file" class="form-control" name="brand_image" id="image"/>
+												<input type="file" class="form-control" name="product_image" id="image"/>
 											</div>
 										</div>
 										<div class="row mb-3">
@@ -50,9 +50,36 @@
 												<h6 class="mb-0"></h6>
 											</div>
 											<div class="col-sm-9 text-secondary">
-												<img id="showImage" src="{{ url('upload/no_image.jpg') }}" alt="Admin" style="width: 100px; hight:100px;">
+												<img id="showImage" src="{{ url('upload/no_image.jpg') }}" alt="Product_Image" style="width: 100px; hight:100px;">
 											</div>
 										</div>
+
+										<div class="row mb-3">
+											<div class="col-sm-3">
+												<h6 class="mb-0">Product Multi Image</h6>
+											</div>
+											<div class="col-sm-9 text-secondary">
+												<input type="file" class="form-control" name="product_multi_image" id="image"/>
+											</div>
+										</div>
+										<div class="row mb-3">
+											<div class="col-sm-3">
+												<h6 class="mb-0"></h6>
+											</div>
+											<div class="col-sm-9 text-secondary">
+												<img id="showImage" src="{{ url('upload/no_image.jpg') }}" alt="Product_Image" style="width: 100px; hight:100px;">
+											</div>
+										</div>
+
+                                        <div class="row mb-3">
+											<div class="col-sm-3">
+												<h6 class="mb-0">Product Description</h6>
+											</div>
+											<div class="form-group col-sm-9 text-secondary">
+												<textarea type="text" class="form-control" name="product_description"></textarea>
+											</div>
+										</div>
+
 										<div class="row">
 											<div class="col-sm-3"></div>
 											<div class="col-sm-9 text-secondary">
