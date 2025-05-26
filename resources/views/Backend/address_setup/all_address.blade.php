@@ -30,29 +30,50 @@
                         <thead>
                             <tr>
                                 <th>SL</th>
-                                <th>Brand Name</th>
-                                <th>Brand Image</th>
+                                <th>Office Name</th>
+                                <th>Office Address</th>
+                                <th>Email Address</th>
+                                <th>Email Address 2</th>
+                                <th>Phone Number</th>
+                                <th>Telephone Number</th>
+                                <th>Days</th>
+                                <th>Start Time</th>
+                                <th>End Time</th>
                                 <th>Action</th>
                             </tr>
                         </thead>
                         <tbody>
-                            {{-- @foreach ($brands as $key=>$item)
+                            @foreach ($data as $key=>$item)
                                 <tr>
                                     <td>{{ $key + 1 }}</td>
-                                    <td>{{ $item->brand_name }}</td>
-                                    <td><img src="{{ (!empty($item->brand_image)) ? url('upload/brand/'.$item->brand_image):url('upload/no_image.jpg') }}" alt="Brand Image" srcset="" style="width: 70px; height:40px;"></td>
+                                    <td>{{ $item->office_name }}</td>
+                                    <td>{{ $item->office_address }}</td>
+                                    <td>{{ $item->email_address }}</td>
+                                    <td>{{ $item->email_address2 }}</td>
+                                    <td>{{ $item->phone_number }}</td>
+                                    <td>{{ $item->telephone_phone_number }}</td>
+                                    <td>{{ $item->days }}</td>
+                                    <td>{{ $item->start_time }}</td>
+                                    <td>{{ $item->end_time }}</td>
                                     <td>
-                                        <a href="{{ route('edit.brand',$item->id) }}" class="btn btn-info">Edit</a>
-                                        <a href="{{ route('delete.brand',$item->id) }}" class="btn btn-danger" id="delete">Delete</a>
+                                        <a href="{{ route('edit.office.address',$item->id) }}" class="btn btn-info">Edit</a>
+                                        <a href="{{ route('delete.office.address',$item->id) }}" class="btn btn-danger" id="delete">Delete</a>
                                     </td>
                                 </tr>
-                            @endforeach --}}
+                            @endforeach
                         </tbody>
                         <tfoot>
                             <tr>
                                 <th>SL</th>
-                                <th>Brand Name</th>
-                                <th>Brand Image</th>
+                                <th>Office Name</th>
+                                <th>Office Address</th>
+                                <th>Email Address</th>
+                                <th>Email Address 2</th>
+                                <th>Phone Number</th>
+                                <th>Telephone Number</th>
+                                <th>Days</th>
+                                <th>Start Time</th>
+                                <th>End Time</th>
                                 <th>Action</th>
                             </tr>
                         </tfoot>

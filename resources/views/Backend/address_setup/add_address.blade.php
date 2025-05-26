@@ -25,7 +25,7 @@
 							<div class="col-lg-10">
 								<div class="card">
 									<div class="card-body">
-                                        <form id="myForm" method="post" action="#" enctype="multipart/form-data">
+                                        <form id="myForm" method="post" action="{{route('store.office.address')}}" enctype="multipart/form-data">
                                             @csrf
 
 										<div class="row mb-3">
@@ -33,7 +33,7 @@
 												<h6 class="mb-0">Office Name</h6>
 											</div>
 											<div class="form-group col-sm-9 text-secondary">
-												<input type="text" class="form-control" name="office_name" />
+												<input type="text" class="form-control" name="office_name" required/>
 											</div>
 										</div>
 
@@ -42,7 +42,7 @@
 												<h6 class="mb-0">Office Address</h6>
 											</div>
 											<div class="form-group col-sm-9 text-secondary">
-												<input type="text" class="form-control" name="office_address" />
+												<input type="text" class="form-control" name="office_address" required/>
 											</div>
 										</div>
 
@@ -51,7 +51,16 @@
 												<h6 class="mb-0">Email Address</h6>
 											</div>
 											<div class="form-group col-sm-9 text-secondary">
-												<input type="email" class="form-control" name="email_address" />
+												<input type="email" class="form-control" name="email_address" required/>
+											</div>
+										</div>
+
+										<div class="row mb-3">
+											<div class="col-sm-3">
+												<h6 class="mb-0">Email Address 2</h6>
+											</div>
+											<div class="form-group col-sm-9 text-secondary">
+												<input type="email" class="form-control" name="email_address2" required/>
 											</div>
 										</div>
 
@@ -60,16 +69,34 @@
 												<h6 class="mb-0">Phone Number</h6>
 											</div>
 											<div class="form-group col-sm-9 text-secondary">
-												<input type="number" class="form-control" name="phone_number" />
+												<input type="number" class="form-control" name="phone_number" required/>
 											</div>
 										</div>
 
 										<div class="row mb-3">
 											<div class="col-sm-3">
-												<h6 class="mb-0">Map</h6>
+												<h6 class="mb-0">Telephone Number</h6>
 											</div>
 											<div class="form-group col-sm-9 text-secondary">
-												<input type="text" class="form-control" name="map" />
+												<input type="text" class="form-control" name="telephone_phone_number" required/>
+											</div>
+										</div>
+
+										<div class="row mb-3">
+											<div class="col-sm-3">
+												<h6 class="mb-0">Latitude</h6>
+											</div>
+											<div class="form-group col-sm-9 text-secondary">
+												<input type="text" class="form-control" name="latitude" required/>
+											</div>
+										</div>
+
+										<div class="row mb-3">
+											<div class="col-sm-3">
+												<h6 class="mb-0">Longitude</h6>
+											</div>
+											<div class="form-group col-sm-9 text-secondary">
+												<input type="text" class="form-control" name="longitude" required/>
 											</div>
 										</div>
 
@@ -79,7 +106,7 @@
 												<h6 class="mb-0">Days</h6>
 											</div>
 											<div class="form-group col-sm-9 text-secondary">
-												<input type="text" class="form-control" name="days" />
+												<input type="text" class="form-control" name="days" required/>
 											</div>
 										</div>
 
@@ -88,7 +115,7 @@
 												<h6 class="mb-0">Start Time</h6>
 											</div>
 											<div class="form-group col-sm-9 text-secondary">
-												<input type="text" class="form-control" name="start_time" />
+												<input type="time" class="form-control" name="start_time" required/>
 											</div>
 										</div>
 
@@ -97,7 +124,7 @@
 												<h6 class="mb-0">End Time</h6>
 											</div>
 											<div class="form-group col-sm-9 text-secondary">
-												<input type="text" class="form-control" name="end_time" />
+												<input type="time" class="form-control" name="end_time" required/>
 											</div>
 										</div>
 
@@ -118,20 +145,8 @@
 		</div>
 		<!--end page wrapper -->
 
-        {{-- image show --}}
-        <script>
-            $(document).ready(function(){
-                $('#image').change(function(e){
-                    var reader = new FileReader();
-                    reader.onload = function(e){
-                        $('#showImage').attr('src',e.target.result);
-                    }
-                    reader.readAsDataURL(e.target.files['0']);
-                });
-            });
-        </script>
         {{-- form valiedtion  --}}
-        <script type="text/javascript">
+        {{-- <script type="text/javascript">
             $(document).ready(function(){
                 $('#myForm').validate({
                     rules:{
@@ -158,5 +173,5 @@
                 });
             });
 
-        </script>
+        </script> --}}
 @endsection
