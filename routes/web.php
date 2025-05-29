@@ -110,6 +110,9 @@ Route::get('product/details',[FrontendViewController::class,'ProductDetails'])->
     //ContactUs Controller
     Route::controller(ContactUsController::class)->group(function () {
         Route::get('add/contact/us', 'AddContactUs')->name('add.contact.us');
+        Route::post('store/contact/us', 'StoreContactUs')->name('store.contact.us');
+        Route::post('store/contact/info', 'StoreContactInfo')->name('store.contact.info');
+        Route::get('all/contact/info', 'AllContactInfo')->name('all.contact.info');
         Route::get('all/contact/us', 'AllContactUs')->name('all.contact.us');
         Route::get('edit/contact/us', 'EditContactUs')->name('edit.contact.us');
         Route::get('update/contact/us', 'UpdateContactUs')->name('update.contact.us');

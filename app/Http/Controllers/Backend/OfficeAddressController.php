@@ -21,7 +21,7 @@ class OfficeAddressController extends Controller
 
     public function StoreOfficeAddress(Request $request)
     {
-         $data=new OfficeAddressSetup();
+        $data=new OfficeAddressSetup();
         $data->office_name=$request->office_name;
         $data->office_address=$request->office_address;
         $data->email_address=$request->email_address;

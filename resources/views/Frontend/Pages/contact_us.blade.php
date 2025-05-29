@@ -228,10 +228,12 @@
           <div class="row">
             <div class="col-lg-4 col-md-4">
               <div class="gettouch_text">
-                <h3 class="sc-title">Get In <span>Touch</span></h3>
-                <p>
-                  Contact us if you have any questions about some of our Leader Engineering Cooling System. You can also call if you need help with a heating, cooling or air quality issues. We provide free quotes for any new equipment installation. Whether you need residential or commercial services, our experienced Leader Engineering Cooling System are ready to serve you..
-                </p>
+                @foreach ($GetData as $data)
+                    <h3 class="sc-title">{{$data->title}}</span></h3>
+                    <p>
+                        {{$data->description}}
+                    </p>
+                @endforeach
                 <h4>Follow us:</h4>
                 <ul class="social_lnks">
                   <li>
@@ -253,8 +255,11 @@
                   id="contactform"
                   name="contactform"
                   method="post"
-                  novalidate
+                  action="{{route('store.contact.info')}}"
                 >
+
+                    @csrf
+
                   <div id="success">
                     <p>Your message was sent successfully!</p>
                   </div>
@@ -269,7 +274,7 @@
                       <div class="input_field">
                         <input
                           type="text"
-                          name="name"
+                          name="user_name"
                           placeholder="Your name"
                         />
                       </div>
@@ -277,7 +282,7 @@
                     </div>
                     <div class="col-lg-6">
                       <div class="input_field">
-                        <input type="number" name="phone" placeholder="Phone" />
+                        <input type="number" name="phone_number" placeholder="Phone" />
                       </div>
                       <!--input_field end-->
                     </div>
@@ -285,7 +290,7 @@
                       <div class="input_field">
                         <input
                           type="email"
-                          name="email"
+                          name="email_address"
                           placeholder="Your e-mail"
                         />
                       </div>
@@ -294,7 +299,7 @@
                     <div class="col-lg-12">
                       <div class="input_field">
                         <textarea
-                          name="message"
+                          name="question"
                           placeholder="Your question"
                         ></textarea>
                       </div>

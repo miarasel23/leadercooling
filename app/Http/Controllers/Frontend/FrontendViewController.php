@@ -4,6 +4,7 @@ namespace App\Http\Controllers\Frontend;
 
 use App\Http\Controllers\Controller;
 use Illuminate\Http\Request;
+use App\Models\ContactUs;
 
 class FrontendViewController extends Controller
 {
@@ -24,7 +25,9 @@ class FrontendViewController extends Controller
 
     public function ContactUs()
     {
-        return view('Frontend.Pages.contact_us');
+        $GetData = ContactUs::get();
+        // @dd($GetData);
+        return view('Frontend.Pages.contact_us',compact('GetData'));
     }
 
     public function ProductDetails()
