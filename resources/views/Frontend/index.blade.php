@@ -503,102 +503,25 @@
         </div>
         <!--sec-title end-->
         <div class="pt_carousel">
+        @foreach ($data as $Item)
           <div class="pt-logo">
             <!-- <img src="images/resources/pt-logo1.png" alt="" /> -->
             <div class="card" style="width: 28rem">
-              <h5 class="card-title card_header">Vaccine</h5>
+              <h5 class="card-title card_header">{{$Item->company_category}}</h5>
               <img
                 class="card-img-top"
-                src="{{asset('Frontend')}}/images/resources/client/provitalogo.jpg"
+                src="{{url('upload/client_logo/'.$Item->company_logo)}}"
                 alt="Card image cap"
                 style="height: 100px; width: auto"
               />
               <div class="card-body" style="background-color: #8a3c36">
-                <h6 class="card-title">Provita Group</h6>
+                <h6 class="card-title">{{$Item->company_name}}</h6>
               </div>
             </div>
           </div>
           <!--pt-logo end-->
-          <div class="pt-logo">
-            <!-- <img src="images/resources/pt-logo1.png" alt="" /> -->
-            <div class="card" style="width: 28rem">
-              <h5 class="card-title card_header">Fish / Meat</h5>
-              <img
-                class="card-img-top"
-                src="{{asset('Frontend')}}/images/resources/client/madina-group.png"
-                alt="Card image cap"
-                style="height: 100px; width: auto"
-              />
-              <div class="card-body" style="background-color: #8a3c36">
-                <h6 class="card-title">Modina Cold Storage</h6>
-              </div>
-            </div>
-          </div>
-          <!--pt-logo end-->
-          <div class="pt-logo">
-            <!-- <img src="images/resources/pt-logo1.png" alt="" /> -->
-            <div class="card" style="width: 28rem">
-              <h5 class="card-title card_header">Fish / Meat</h5>
-              <img
-                class="card-img-top"
-                src="{{asset('Frontend')}}/images/resources/pt-logo1.png"
-                alt="Card image cap"
-                style="height: 100px; width: auto"
-              />
-              <div class="card-body" style="background-color: #8a3c36">
-                <h6 class="card-title">Sea Fish</h6>
-              </div>
-            </div>
-          </div>
-          <!--pt-logo end-->
-          <div class="pt-logo">
-            <!-- <img src="images/resources/pt-logo1.png" alt="" /> -->
-            <div class="card" style="width: 28rem">
-              <h5 class="card-title card_header">Chicken</h5>
-              <img
-                class="card-img-top"
-                src="{{asset('Frontend')}}/images/resources/client/titas.png"
-                alt="Card image cap"
-                style="height: 100px; width: auto"
-              />
-              <div class="card-body" style="background-color: #8a3c36">
-                <h6 class="card-title">Titas Food & Agro</h6>
-              </div>
-            </div>
-          </div>
-          <!--pt-logo end-->
-          <div class="pt-logo">
-            <!-- <img src="images/resources/pt-logo1.png" alt="" /> -->
-            <div class="card" style="width: 28rem">
-              <h5 class="card-title card_header">Others</h5>
-              <img
-                class="card-img-top"
-                src="{{asset('Frontend')}}/images/resources/client/partex.png"
-                alt="Card image cap"
-                style="height: 100px; width: 80%"
-              />
-              <div class="card-body" style="background-color: #8a3c36">
-                <h6 class="card-title">Partex Group</h6>
-              </div>
-            </div>
-          </div>
-          <!--pt-logo end-->
-          <div class="pt-logo">
-            <!-- <img src="images/resources/pt-logo1.png" alt="" /> -->
-            <div class="card" style="width: 28rem">
-              <h5 class="card-title card_header">Others</h5>
-              <img
-                class="card-img-top"
-                src="{{asset('Frontend')}}/images/resources/pt-logo1.png"
-                alt="Card image cap"
-                style="height: 100px; width: auto"
-              />
-              <div class="card-body" style="background-color: #8a3c36">
-                <h6 class="card-title">Simanto Squire Market</h6>
-              </div>
-            </div>
-          </div>
-          <!--pt-logo end-->
+        @endforeach
+
           <div class="pt-logo" style="display: none">
             <div class="card" style="width: 28rem">
               <h5 class="card-title card_header"></h5>

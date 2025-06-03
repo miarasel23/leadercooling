@@ -18,7 +18,7 @@
             </div>
             <div class="ms-auto">
                 <div class="btn-group">
-                    <a href="{{route('add.product')}}" class="btn btn-primary">Add Product</a>
+                    <a href="{{route('add.client')}}" class="btn btn-primary">Add Client</a>
                 </div>
             </div>
         </div>
@@ -30,29 +30,32 @@
                         <thead>
                             <tr>
                                 <th>SL</th>
-                                <th>Brand Name</th>
-                                <th>Brand Image</th>
+                                <th>Company Category</th>
+                                <th>Company Name</th>
+                                <th>Company Logo</th>
                                 <th>Action</th>
                             </tr>
                         </thead>
                         <tbody>
-                            {{-- @foreach ($brands as $key=>$item)
+                            @foreach ($data as $key=>$item)
                                 <tr>
                                     <td>{{ $key + 1 }}</td>
-                                    <td>{{ $item->brand_name }}</td>
-                                    <td><img src="{{ (!empty($item->brand_image)) ? url('upload/brand/'.$item->brand_image):url('upload/no_image.jpg') }}" alt="Brand Image" srcset="" style="width: 70px; height:40px;"></td>
+                                    <td>{{ $item->company_name }}</td>
+                                    <td>{{ $item->company_category }}</td>
+                                    <td><img src="{{ (!empty($item->company_logo)) ? url('upload/client_logo/'.$item->company_logo):url('upload/no_image.jpg') }}" alt="company_logo" srcset="" style="width: 70px; height:40px;"></td>
                                     <td>
-                                        <a href="{{ route('edit.brand',$item->id) }}" class="btn btn-info">Edit</a>
-                                        <a href="{{ route('delete.brand',$item->id) }}" class="btn btn-danger" id="delete">Delete</a>
+                                        <a href="{{ route('edit.client',$item->id) }}" class="btn btn-info">Edit</a>
+                                        <a href="{{ route('delete.client',$item->id) }}" class="btn btn-danger" id="delete">Delete</a>
                                     </td>
                                 </tr>
-                            @endforeach --}}
+                            @endforeach
                         </tbody>
                         <tfoot>
                             <tr>
                                 <th>SL</th>
-                                <th>Brand Name</th>
-                                <th>Brand Image</th>
+                                <th>Company Category</th>
+                                <th>Company Name</th>
+                                <th>Company Logo</th>
                                 <th>Action</th>
                             </tr>
                         </tfoot>

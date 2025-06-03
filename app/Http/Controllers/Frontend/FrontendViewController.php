@@ -6,12 +6,14 @@ use App\Http\Controllers\Controller;
 use Illuminate\Http\Request;
 use App\Models\ContactUs;
 use App\Models\AboutUs;
+use App\Models\Client;
 
 class FrontendViewController extends Controller
 {
     public function Home()
     {
-        return view('Frontend.index');
+        $data = Client::get();
+        return view('Frontend.index',compact('data'));
     }
 
     public function AboutUs()

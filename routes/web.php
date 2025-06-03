@@ -63,6 +63,7 @@ Route::get('product/details',[FrontendViewController::class,'ProductDetails'])->
     //Client Controller
     Route::controller(ClientController::class)->group(function () {
         Route::get('add/client', 'AddClient')->name('add.client');
+        Route::post('store/client', 'StoreClient')->name('store.client');
         Route::get('all/client', 'AllClient')->name('all.client');
         Route::get('edit/client', 'EditClient')->name('edit.client');
         Route::get('delete/client', 'DeleteClient')->name('delete.client');
