@@ -70,6 +70,7 @@ Route::get('product/details',[FrontendViewController::class,'ProductDetails'])->
     //About Controller
     Route::controller(AboutController::class)->group(function () {
         Route::get('add/about', 'AddAbout')->name('add.about');
+        Route::post('store/about', 'StoreAbout')->name('store.about');
         Route::get('all/about', 'AllAbout')->name('all.about');
         Route::get('edit/about', 'EditAbout')->name('edit.about');
         Route::get('delete/about', 'DeleteAbout')->name('delete.about');
@@ -77,9 +78,10 @@ Route::get('product/details',[FrontendViewController::class,'ProductDetails'])->
     //Our Advantages Controller
     Route::controller(OurAdvantagesController::class)->group(function () {
         Route::get('add/our/advantages', 'AddOurAdvantages')->name('add.our.advantages');
+        Route::post('store/our/advantages', 'StoreOurAdvantages')->name('store.our.advantages');
         Route::get('all/our/advantages', 'AllOurAdvantages')->name('all.our.advantages');
         Route::get('edit/our/advantages', 'EditOurAdvantages')->name('edit.our.advantages');
-        Route::get('delete/our/advantages', 'DeleteOurAdvantages')->name('delete.aboutour.advantages');
+        Route::get('delete/our/advantages', 'DeleteOurAdvantages')->name('delete.our.advantages');
     });
     //LECSL Controller
     Route::controller(LECSLController::class)->group(function () {

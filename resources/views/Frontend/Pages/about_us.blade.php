@@ -16,35 +16,21 @@
     <div class="page-content">
       <section class="block pt-0">
         <div class="container">
-          <div class="about_us_sec">
+        @foreach ($data as $Item)
+            <div class="about_us_sec">
             <div class="row">
               <div class="col-lg-6 col-md-6 abt">
                 <div class="abt-img">
-                  <img src="{{asset('Frontend/images/resources/abt-img.jpg')}}" alt="" />
+                  <img src="{{asset('upload/about/'.$Item->about_image)}}" alt="" />
                 </div>
                 <!--abt-img end-->
               </div>
               <div class="col-lg-6 col-md-6 inf">
                 <div class="abt-info">
                   <!-- <h4>Excellence has been our hallmark since 2010</h4> -->
-                  <h2><span>About</span> of Our Company</h2>
+                  <h2>{{$Item->about_name}}</h2>
                   <p>
-                    We are a service-based Company with a mission to provide our
-                    Customers with Quality Services. Our Goal is to be a
-                    world-class industrial air-conditioning and refrigerations
-                    systems service provider. So, no matter how complex your
-                    mission, you can rely on our strategic commitment to achieve
-                    results with a trusted partner that cares.We believe that
-                    delivering outstanding client service is paramount and our
-                    entire business is organized to achieve this.
-                  </p>
-                  <p>
-                    Our people are highly motivated by a business culture that
-                    recognizes the skills of every individual, an environment
-                    where people are respected and supported. We work closely
-                    with our clients to develop a thorough understanding of
-                    their business in order to develop a relationship that is
-                    mutually rewarding and fulfilling
+                    {{$Item->about_description}}
                   </p>
                 </div>
                 <!--abt-info end-->
@@ -52,6 +38,7 @@
             </div>
           </div>
           <!--about_us_sec end-->
+        @endforeach
         </div>
       </section>
       <!--about-us end-->
