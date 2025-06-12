@@ -18,6 +18,47 @@
 						</nav>
 					</div>
 				</div>
+				<!--meta title and meta description start-->
+                <div class="container">
+					<div class="main-body">
+						<div class="row">
+							<div class="col-lg-10">
+								<div class="card">
+									<div class="card-body">
+                                        <form id="myForm" method="post" action="#" enctype="multipart/form-data">
+                                            @csrf
+
+										<div class="row mb-3">
+											<div class="col-sm-3">
+												<h6 class="mb-0">Meta Title</h6>
+											</div>
+											<div class="form-group col-sm-9 text-secondary">
+												<input type="text" class="form-control" name="meta_title" />
+											</div>
+										</div>
+
+										<div class="row mb-3">
+											<div class="col-sm-3">
+												<h6 class="mb-0">Meta Description</h6>
+											</div>
+											<div class="col-sm-9 text-secondary">
+												<textarea type="text" class="form-control" name="meta_description" id="image"></textarea>
+											</div>
+										</div>
+										<div class="row">
+											<div class="col-sm-3"></div>
+											<div class="col-sm-9 text-secondary">
+												<input type="submit" class="btn btn-primary px-4" value="Save Changes"/>
+											</div>
+										</div>
+                                    </form>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<!--meta title and meta description end-->
 				<!--end breadcrumb-->
 				<div class="container">
 					<div class="main-body">

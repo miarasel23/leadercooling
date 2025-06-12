@@ -32,8 +32,9 @@ Route::get('product/details',[FrontendViewController::class,'ProductDetails'])->
         Route::get('add/slider', 'AddSlider')->name('add.slider');
         Route::post('slider/store', 'SliderStore')->name('store.slider');
         Route::get('all/slider', 'AllUSlider')->name('all.slider');
-        Route::get('edit/slider', 'EditSlider')->name('edit.slider');
-        Route::get('delete/slider', 'DeleteSlider')->name('delete.slider');
+        Route::get('edit/slider/{id}', 'EditSlider')->name('edit.slider');
+        Route::post('update/slider', 'UpdateSlider')->name('update.slider');
+        Route::get('delete/slider/{id}', 'DeleteSlider')->name('delete.slider');
     });
     //Office Address Controller
     Route::controller(OfficeAddressController::class)->group(function () {
