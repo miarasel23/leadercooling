@@ -84,6 +84,14 @@
 
 										<div class="row mb-3">
 											<div class="col-sm-3">
+												<h6 class="mb-0">Map Src Link</h6>
+											</div>
+											<div class="form-group col-sm-9 text-secondary">
+												<input type="text" class="form-control" name="map_src" required/>
+											</div>
+										</div>
+										<div class="row mb-3">
+											<div class="col-sm-3">
 												<h6 class="mb-0">Latitude</h6>
 											</div>
 											<div class="form-group col-sm-9 text-secondary">

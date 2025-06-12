@@ -41,8 +41,9 @@ Route::get('product/details',[FrontendViewController::class,'ProductDetails'])->
         Route::get('add/office/address', 'AddOfficeAddress')->name('add.office.address');
         Route::post('store/office/address', 'StoreOfficeAddress')->name('store.office.address');
         Route::get('all/office/address', 'AllOfficeAddress')->name('all.office.address');
-        Route::get('edit/office/address', 'EditOfficeAddress')->name('edit.office.address');
-        Route::get('delete/office/address', 'DeleteOfficeAddress')->name('delete.office.address');
+        Route::get('edit/office/address/{id}', 'EditOfficeAddress')->name('edit.office.address');
+        Route::post('update/office/address', 'UpdateOfficeAddress')->name('update.office.address');
+        Route::get('delete/office/address/{id}', 'DeleteOfficeAddress')->name('delete.office.address');
     });
     //product Controller
     Route::controller(ProductController::class)->group(function () {

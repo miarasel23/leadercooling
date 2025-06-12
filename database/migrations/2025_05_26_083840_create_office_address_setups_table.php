@@ -19,11 +19,12 @@ return new class extends Migration
             $table->string('email_address2');
             $table->string('phone_number');
             $table->string('telephone_phone_number');
+            $table->text('map_src')->nullable();
             $table->string('latitude')->nullable();
             $table->string('longitude')->nullable();
             $table->string('days')->nullable();
-            $table->string('start_time');
-            $table->string('end_time');
+            $table->string('start_time')->nullable();
+            $table->string('end_time')->nullable();
             $table->timestamps();
         });
     }
