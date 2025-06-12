@@ -19,6 +19,9 @@
 					</div>
 				</div>
 				<!--end breadcrumb-->
+                @php
+                    $aboutMeta = App\Models\AboutMeta::findOrFail(1);
+                @endphp
                 {{-- meta title and description section start --}}
                 <div class="container">
 					<div class="main-body">
@@ -26,15 +29,16 @@
 							<div class="col-lg-10">
 								<div class="card">
 									<div class="card-body">
-                                        <form id="myForm" method="post" action="#" enctype="multipart/form-data">
+                                        <form id="myForm" method="post" action="{{route('update.about.meta')}}" enctype="multipart/form-data">
                                             @csrf
 
+                                            <input type="hidden" name="id" value="{{$aboutMeta->id}}">
 										<div class="row mb-3">
 											<div class="col-sm-3">
 												<h6 class="mb-0">Meta Title</h6>
 											</div>
 											<div class="form-group col-sm-9 text-secondary">
-												<input type="text" class="form-control" name="meta_title" />
+												<input type="text" class="form-control" name="meta_title" value="{{$aboutMeta->meta_title}}"/>
 											</div>
 										</div>
 
@@ -43,7 +47,7 @@
 												<h6 class="mb-0">Meta Description</h6>
 											</div>
 											<div class="form-group col-sm-9 text-secondary">
-												<textarea type="text" class="form-control" name="meta_description"></textarea>
+												<textarea type="text" class="form-control" name="meta_description">{{$aboutMeta->meta_description}}</textarea>
 											</div>
 										</div>
 
@@ -61,7 +65,7 @@
 					</div>
 				</div>
                 {{-- meta title and description section end --}}
-				<div class="container">
+				{{-- <div class="container">
 					<div class="main-body">
 						<div class="row">
 							<div class="col-lg-10">
@@ -75,7 +79,7 @@
 												<h6 class="mb-0">About Name</h6>
 											</div>
 											<div class="form-group col-sm-9 text-secondary">
-												<input type="text" class="form-control" name="about_name" />
+												<input type="text" class="form-control" name="about_name" required/>
 											</div>
 										</div>
 
@@ -84,7 +88,7 @@
 												<h6 class="mb-0">About Description</h6>
 											</div>
 											<div class="form-group col-sm-9 text-secondary">
-												<textarea type="text" class="form-control" name="about_description"></textarea>
+												<textarea type="text" class="form-control" name="about_description" required></textarea>
 											</div>
 										</div>
 
@@ -93,7 +97,7 @@
 												<h6 class="mb-0">About Image</h6>
 											</div>
 											<div class="col-sm-9 text-secondary">
-												<input type="file" class="form-control" name="about_image" id="image"/>
+												<input type="file" class="form-control" name="about_image" id="image" required/>
 											</div>
 										</div>
 										<div class="row mb-3">
@@ -116,7 +120,7 @@
 							</div>
 						</div>
 					</div>
-				</div>
+				</div> --}}
 			</div>
 		</div>
 		<!--end page wrapper -->

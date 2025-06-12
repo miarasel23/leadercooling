@@ -52,16 +52,6 @@ Route::get('product/details',[FrontendViewController::class,'ProductDetails'])->
         Route::get('edit/product', 'EditProduct')->name('edit.product');
         Route::get('delete/product', 'DeleteProduct')->name('delete.product');
     });
-    //Service Controller
-    Route::controller(ServiceController::class)->group(function () {
-        Route::get('add/service', 'AddService')->name('add.service');
-        Route::get('all/service', 'AllService')->name('all.service');
-        Route::get('edit/service', 'EditService')->name('edit.service');
-        Route::get('delete/service', 'DeleteService')->name('delete.service');
-
-        Route::get('add/offer', 'AddOffer')->name('add.offer');
-        Route::get('all/offer', 'AllOffer')->name('all.offer');
-    });
     //Client Controller
     Route::controller(ClientController::class)->group(function () {
         Route::get('add/client', 'AddClient')->name('add.client');
@@ -75,8 +65,10 @@ Route::get('product/details',[FrontendViewController::class,'ProductDetails'])->
         Route::get('add/about', 'AddAbout')->name('add.about');
         Route::post('store/about', 'StoreAbout')->name('store.about');
         Route::get('all/about', 'AllAbout')->name('all.about');
-        Route::get('edit/about', 'EditAbout')->name('edit.about');
-        Route::get('delete/about', 'DeleteAbout')->name('delete.about');
+        Route::get('edit/about/{id}', 'EditAbout')->name('edit.about');
+
+        Route::post('update/meta', 'UpdateAboutMeta')->name('update.about.meta');
+        Route::post('update/about', 'UpdateAbout')->name('update.about');
     });
     //Our Advantages Controller
     Route::controller(OurAdvantagesController::class)->group(function () {

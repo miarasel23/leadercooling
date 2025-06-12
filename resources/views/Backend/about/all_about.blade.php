@@ -16,11 +16,6 @@
                     </ol>
                 </nav>
             </div>
-            <div class="ms-auto">
-                <div class="btn-group">
-                    <a href="{{route('add.product')}}" class="btn btn-primary">Add Product</a>
-                </div>
-            </div>
         </div>
         <!--end breadcrumb-->
         <div class="card">
@@ -45,7 +40,7 @@
                                     <td>{{ $item->about_description }}</td>
                                     <td>
                                         <a href="{{ route('edit.about',$item->id) }}" class="btn btn-info">Edit</a>
-                                        <a href="{{ route('delete.about',$item->id) }}" class="btn btn-danger" id="delete">Delete</a>
+                                        {{-- <a href="{{ route('delete.about',$item->id) }}" class="btn btn-danger" id="delete">Delete</a> --}}
                                     </td>
                                 </tr>
                             @endforeach
