@@ -71,44 +71,14 @@ Route::get('product/details',[FrontendViewController::class,'ProductDetails'])->
         Route::post('update/meta', 'UpdateAboutMeta')->name('update.about.meta');
         Route::post('update/about', 'UpdateAbout')->name('update.about');
     });
-    //Our Advantages Controller
-    Route::controller(OurAdvantagesController::class)->group(function () {
-        Route::get('add/our/advantages', 'AddOurAdvantages')->name('add.our.advantages');
-        Route::post('store/our/advantages', 'StoreOurAdvantages')->name('store.our.advantages');
-        Route::get('all/our/advantages', 'AllOurAdvantages')->name('all.our.advantages');
-        Route::get('edit/our/advantages', 'EditOurAdvantages')->name('edit.our.advantages');
-        Route::get('delete/our/advantages', 'DeleteOurAdvantages')->name('delete.our.advantages');
-    });
-    //LECSL Controller
-    Route::controller(LECSLController::class)->group(function () {
-        Route::get('add/lecsl', 'AddLECSL')->name('add.lecsl');
-        Route::get('all/lecsl', 'AllLECSL')->name('all.lecsl');
-        Route::get('edit/lecsl', 'EditLECSL')->name('edit.lecsl');
-        Route::get('update/lecsl', 'UpdateLECSL')->name('update.lecsl');
-        Route::get('delete/lecsl', 'DeleteLECSL')->name('delete.lecsl');
-    });
-    //mission.vision Controller
-    Route::controller(MissionVisionController::class)->group(function () {
-        Route::get('add/mission/vision', 'AddMissionVision')->name('add.mission.vision');
-        Route::get('all/mission/vision', 'AllMissionVision')->name('all.mission.vision');
-        Route::get('edit/mission/vision', 'EditMissionVision')->name('edit.mission.vision');
-        Route::get('update/mission/vision', 'UpdateMissionVision')->name('update.mission.vision');
-        Route::get('delete/mission/vision', 'DeleteMissionVision')->name('delete.mission.vision');
-    });
-    //Choose Setup Controller
-    Route::controller(ChooseSetupController::class)->group(function () {
-        Route::get('add/category', 'AddCategory')->name('add.category');
-        Route::get('add/choose/setup', 'AddChooseSetup')->name('add.choose.setup');
-        Route::get('all/choose/setup', 'AllChooseSetup')->name('all.choose.setup');
-        Route::get('all/category', 'AllCategory')->name('all.category');
-        Route::get('edit/choose/setup', 'EditChooseSetup')->name('edit.choose.setup');
-        Route::get('update/choose/setup', 'UpdateChooseSetup')->name('update.choose.setup');
-        Route::get('delete/choose/setup', 'DeleteChooseSetup')->name('delete.choose.setup');
-    });
+
     //ContactUs Controller
     Route::controller(ContactUsController::class)->group(function () {
         Route::get('add/contact/us', 'AddContactUs')->name('add.contact.us');
         Route::post('store/contact/us', 'StoreContactUs')->name('store.contact.us');
+        Route::post('update/meta', 'UpdateContactMeta')->name('update.contact.meta');
+        Route::post('update/contact/us', 'UpdateContactUs')->name('update.contact.us');
+
         Route::post('store/contact/info', 'StoreContactInfo')->name('store.contact.info');
         Route::get('all/contact/info', 'AllContactInfo')->name('all.contact.info');
         Route::get('all/contact/us', 'AllContactUs')->name('all.contact.us');

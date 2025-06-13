@@ -5,12 +5,14 @@ namespace App\Http\Controllers\Backend;
 use App\Http\Controllers\Controller;
 use Illuminate\Http\Request;
 use App\Models\Client;
+use App\Models\ContactMeta;
 
 class ClientController extends Controller
 {
     public function AddClient()
     {
-        return view('Backend.client.add_client');
+        
+        return view('Backend.client.add_client',compact('get_meta'));
     }
 
     public function AllClient()

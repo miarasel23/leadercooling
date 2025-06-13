@@ -18,7 +18,7 @@
             </div>
             <div class="ms-auto">
                 <div class="btn-group">
-                    <a href="{{route('add.contact.us')}}" class="btn btn-primary">Add Contact</a>
+                    <a href="{{route('add.contact.us')}}" class="btn btn-primary">Update Contact</a>
                 </div>
             </div>
         </div>
@@ -32,7 +32,6 @@
                                 <th>SL</th>
                                 <th>Title</th>
                                 <th>Description</th>
-                                <th>Action</th>
                             </tr>
                         </thead>
                         <tbody>
@@ -41,10 +40,10 @@
                                     <td>{{ $key + 1 }}</td>
                                     <td>{{ $item->title }}</td>
                                     <td>{{ $item->description }}</td>
-                                    <td>
+                                    {{-- <td>
                                         <a href="{{ route('edit.contact.us',$item->id) }}" class="btn btn-info">Edit</a>
                                         <a href="{{ route('delete.contact.us',$item->id) }}" class="btn btn-danger" id="delete">Delete</a>
-                                    </td>
+                                    </td> --}}
                                 </tr>
                             @endforeach
                         </tbody>
@@ -53,7 +52,6 @@
                                 <th>SL</th>
                                 <th>Title</th>
                                 <th>Description</th>
-                                <th>Action</th>
                             </tr>
                         </tfoot>
                     </table>
