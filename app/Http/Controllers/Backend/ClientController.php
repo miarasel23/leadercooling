@@ -39,4 +39,14 @@ class ClientController extends Controller
         );
         return redirect()->route('all.client')->with($notification);
     }
+
+    public function DeleteClient($id)
+    {
+        Client::findOrFail($id)->delete();
+        $notification= array(
+            'message'=>'Client Deleted Successfully !',
+            'alert-type' =>'success'
+        );
+        return redirect()->back()->with($notification);
+    }
 }

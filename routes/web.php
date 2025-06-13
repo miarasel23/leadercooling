@@ -48,6 +48,7 @@ Route::get('product/details',[FrontendViewController::class,'ProductDetails'])->
     //product Controller
     Route::controller(ProductController::class)->group(function () {
         Route::get('add/product', 'AddProduct')->name('add.product');
+        Route::post('store/product', 'StoreProduct')->name('store.product');
         Route::get('all/product', 'AllProduct')->name('all.product');
         Route::get('edit/product', 'EditProduct')->name('edit.product');
         Route::get('delete/product', 'DeleteProduct')->name('delete.product');
@@ -58,7 +59,7 @@ Route::get('product/details',[FrontendViewController::class,'ProductDetails'])->
         Route::post('store/client', 'StoreClient')->name('store.client');
         Route::get('all/client', 'AllClient')->name('all.client');
         Route::get('edit/client', 'EditClient')->name('edit.client');
-        Route::get('delete/client', 'DeleteClient')->name('delete.client');
+        Route::get('delete/client/{id}', 'DeleteClient')->name('delete.client');
     });
     //About Controller
     Route::controller(AboutController::class)->group(function () {

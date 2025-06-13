@@ -44,7 +44,7 @@
                                     <td>{{ $item->company_category }}</td>
                                     <td><img src="{{ (!empty($item->company_logo)) ? url('upload/client_logo/'.$item->company_logo):url('upload/no_image.jpg') }}" alt="company_logo" srcset="" style="width: 70px; height:40px;"></td>
                                     <td>
-                                        <a href="{{ route('edit.client',$item->id) }}" class="btn btn-info">Edit</a>
+                                        {{-- <a href="{{ route('edit.client',$item->id) }}" class="btn btn-info">Edit</a> --}}
                                         <a href="{{ route('delete.client',$item->id) }}" class="btn btn-danger" id="delete">Delete</a>
                                     </td>
                                 </tr>
