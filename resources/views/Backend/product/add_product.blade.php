@@ -34,7 +34,7 @@
                                                 <h6 class="mb-0">Product Name</h6>
                                             </div>
                                             <div class="form-group col-sm-9 text-secondary">
-                                                <input type="text" class="form-control" name="product_name" />
+                                                <input type="text" class="form-control" name="product_name" required/>
                                             </div>
                                         </div>
 
@@ -43,8 +43,8 @@
                                                 <h6 class="mb-0">Product Image</h6>
                                             </div>
                                             <div class="col-sm-9 text-secondary">
-                                                <input type="file" class="form-control" name="product_image"
-                                                    id="image" />
+                                                <input type="file" class="form-control" name="Product_Image"
+                                                    id="image" required/>
                                             </div>
                                         </div>
                                         <div class="row mb-3">
@@ -56,8 +56,9 @@
                                                     alt="Product_Image" style="width: 100px; hight:100px;">
                                             </div>
                                         </div>
-
-                                        <div class="row mb-3">
+                                        <input type="hidden" class="form-control" name="product_multi_image" id="image"
+                                            multiple />
+                                        {{-- <div class="row mb-3">
                                             <div class="col-sm-3">
                                                 <h6 class="mb-0">Product Multi Image</h6>
                                             </div>
@@ -65,7 +66,7 @@
                                                 <input type="file" class="form-control" name="product_multi_image"
                                                     id="image" multiple />
                                             </div>
-                                        </div>
+                                        </div> --}}
                                         {{-- <div class="row mb-3">
                                             <div class="col-sm-3">
                                                 <h6 class="mb-0"></h6>

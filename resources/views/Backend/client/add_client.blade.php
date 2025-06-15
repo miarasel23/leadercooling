@@ -33,7 +33,7 @@
 												<h6 class="mb-0">Company Name</h6>
 											</div>
 											<div class="form-group col-sm-9 text-secondary">
-												<input type="text" class="form-control" name="company_name" />
+												<input type="text" class="form-control" name="company_name" required/>
 											</div>
 										</div>
 										<div class="row mb-3">

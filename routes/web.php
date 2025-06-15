@@ -50,8 +50,9 @@ Route::get('product/details',[FrontendViewController::class,'ProductDetails'])->
         Route::get('add/product', 'AddProduct')->name('add.product');
         Route::post('store/product', 'StoreProduct')->name('store.product');
         Route::get('all/product', 'AllProduct')->name('all.product');
-        Route::get('edit/product', 'EditProduct')->name('edit.product');
-        Route::get('delete/product', 'DeleteProduct')->name('delete.product');
+        Route::get('edit/product/{id}', 'EditProduct')->name('edit.product');
+        Route::post('update/product/', 'UpdateProduct')->name('update.product');
+        Route::get('delete/product/{id}', 'DeleteProduct')->name('delete.product');
     });
     //Client Controller
     Route::controller(ClientController::class)->group(function () {
@@ -90,9 +91,8 @@ Route::get('product/details',[FrontendViewController::class,'ProductDetails'])->
     Route::controller(SocialMediaController::class)->group(function () {
         Route::get('add/social/media', 'AddSocialMedia')->name('add.social.media');
         Route::get('all/social/media', 'AllSocialMedia')->name('all.social.media');
-        Route::get('edit/social/media', 'EditSocialMedia')->name('edit.social.media');
-        Route::get('update/social/media', 'UpdateSocialMedia')->name('update.social.media');
-        Route::get('delete/social/media', 'DeleteSocialMedia')->name('delete.social.media');
+        Route::post('update/social/media', 'UpdateSocialMedia')->name('update.social.media');
+
     });
     //Settings Controller
     Route::controller(SettingsController::class)->group(function () {

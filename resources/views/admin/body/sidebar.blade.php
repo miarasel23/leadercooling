@@ -112,18 +112,18 @@
             <ul>
                 <li> <a href="{{route('add.social.media')}}"><i class='bx bx-radio-circle'></i>Add Social Media</a>
                 </li>
-                <li> <a href="{{route('all.social.media')}}"><i class='bx bx-radio-circle'></i>All Social Media</a>
-                </li>
+                {{-- <li> <a href="{{route('all.social.media')}}"><i class='bx bx-radio-circle'></i>All Social Media</a>
+                </li> --}}
             </ul>
         </li>
 
-        <li>
+        {{-- <li>
             <a href="{{route('update.settings')}}">
                 <div class="parent-icon"><i class="bx bx-category"></i>
                 </div>
                 <div class="menu-title">Settings</div>
             </a>
-        </li>
+        </li> --}}
 
     </ul>
     <!--end navigation-->
