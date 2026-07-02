@@ -1153,6 +1153,7 @@ body.layout2 {
 
 .layout2 section {
   position: relative;
+  margin-top: 15%;
 }
 .layout2 input,
 .layout2 textarea {

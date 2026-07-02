@@ -31,6 +31,23 @@
                                             <input type="hidden" name="id" value="{{$slider->id}}">
                                             <input type="hidden" name="old_image" value="{{$slider->slider_image}}">
 
+
+                                             <div class="row mb-3">
+                                            <div class="col-sm-3">
+                                                <h6 class="mb-0">Title</h6>
+                                            </div>
+                                            <div class="form-group col-sm-9 text-secondary">
+                                                <input type="text" class="form-control" name="title" value="{{$slider->title}}" placeholder="Title"/>
+                                            </div>
+                                        </div>
+										<div class="row mb-3">
+											<div class="col-sm-3">
+												<h6 class="mb-0">Description</h6>
+											</div>
+											<div class="col-sm-9 text-secondary">
+												<textarea type="text" class="form-control" rows="10" name="description" placeholder="Description"> {{$slider->description}}</textarea>
+											</div>
+										</div>
 										<div class="row mb-3">
 											<div class="col-sm-3">
 												<h6 class="mb-0">Update Slider Image</h6>

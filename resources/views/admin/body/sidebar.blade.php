@@ -93,10 +93,10 @@
             <a href="javascript:;" class="has-arrow">
                 <div class="parent-icon"><i class="bx bx-category"></i>
                 </div>
-                <div class="menu-title">Contact Us</div>
+                <div class="menu-title">Meta & Contact Us</div>
             </a>
             <ul>
-                <li> <a href="{{route('add.contact.us')}}"><i class='bx bx-radio-circle'></i>Add Contact</a>
+                <li> <a href="{{route('add.contact.us')}}"><i class='bx bx-radio-circle'></i>Add Contact & Meta</a>
                 </li>
                 <li> <a href="{{route('all.contact.us')}}"><i class='bx bx-radio-circle'></i>All Contact</a>
                 </li>
@@ -112,19 +112,7 @@
             <ul>
                 <li> <a href="{{route('add.social.media')}}"><i class='bx bx-radio-circle'></i>Add Social Media</a>
                 </li>
-                {{-- <li> <a href="{{route('all.social.media')}}"><i class='bx bx-radio-circle'></i>All Social Media</a>
-                </li> --}}
             </ul>
         </li>
-
-        {{-- <li>
-            <a href="{{route('update.settings')}}">
-                <div class="parent-icon"><i class="bx bx-category"></i>
-                </div>
-                <div class="menu-title">Settings</div>
-            </a>
-        </li> --}}
-
     </ul>
-    <!--end navigation-->
 </div>

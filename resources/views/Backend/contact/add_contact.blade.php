@@ -27,34 +27,57 @@
 									<div class="card-body">
                                         <form id="myForm" method="post" action="{{route('update.contact.meta')}}" enctype="multipart/form-data">
                                             @csrf
-
-                                            <input type="hidden" name="id" value="{{$get_meta->id}}">
-										<div class="row mb-3">
+                                        <div class="row mb-3">
 											<div class="col-sm-3">
-												<h6 class="mb-0">Meta Title</h6>
+												<h6 class="mb-0">Select Page</h6>
 											</div>
-											<div class="form-group col-sm-9 text-secondary">
-												<input type="text" class="form-control" name="meta_title" value="{{$get_meta->meta_title}}"/>
-											</div>
+                                            <div class="col-sm-9 text-secondary">
+                                                <select class="form-select" name="page" required>
+                                                    <option value="home">Home</option>
+                                                    <option value="about">About Us</option>
+                                                    <option value="product">Product</option>
+                                                    <option value="contact">Contact Us</option>
+                                                </select>
+                                            </div>
 										</div>
 
+                                        <div class="row mb-3">
+                                            <div class="col-sm-3">
+                                                <h6 class="mb-0">Canonical</h6>
+                                            </div>
+                                            <div class="form-group col-sm-9 text-secondary">
+                                                <input type="text" class="form-control" name="canonical" placeholder="Add Canonical" required />
+                                            </div>
+                                        </div>
+
+                                         <div class="row mb-3">
+                                            <div class="col-sm-3">
+                                                <h6 class="mb-0">Meta Title</h6>
+                                            </div>
+                                            <div class="form-group col-sm-9 text-secondary">
+                                                <input type="text" class="form-control" name="meta_title" placeholder="Add Meta Title" required/>
+                                            </div>
+                                        </div>
 										<div class="row mb-3">
 											<div class="col-sm-3">
 												<h6 class="mb-0">Meta Description</h6>
 											</div>
 											<div class="col-sm-9 text-secondary">
-												<textarea type="text" class="form-control" name="meta_description">{{$get_meta->meta_description}}</textarea>
+												<textarea type="text" class="form-control" rows="10" name="meta_description" placeholder="Add Meta Description" required></textarea>
 											</div>
 										</div>
+
+
 										<div class="row">
 											<div class="col-sm-3"></div>
 											<div class="col-sm-9 text-secondary">
-												<input type="submit" class="btn btn-primary px-4" value="Save Changes"/>
+												<input type="submit" class="btn btn-primary px-4" value="Save"/>
 											</div>
 										</div>
                                     </form>
 									</div>
 								</div>
+
 							</div>
 						</div>
 					</div>
@@ -85,7 +108,7 @@
 												<h6 class="mb-0">Description</h6>
 											</div>
 											<div class="col-sm-9 text-secondary">
-												<textarea type="text" class="form-control" name="description">{{$get_contact->description}}</textarea>
+												<textarea type="text" class="form-control" rows="10" name="description">{{$get_contact->description}}</textarea>
 											</div>
 										</div>
 										<div class="row">

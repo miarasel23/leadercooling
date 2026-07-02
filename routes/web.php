@@ -20,11 +20,54 @@ use App\Http\Controllers\Backend\SocialMediaController;
 use App\Http\Controllers\Backend\SettingsController;
 
 
+// Route for seo
+
+Route::get('clean_room.html', function() {
+    return redirect()->route('product.details', ['id' => 10]);
+});
+Route::get('ammonia_cold.html', function() {
+    return redirect()->route('product.details', ['id' => 2]);
+});
+Route::get('round_cool_tower.html', function() {
+    return redirect()->route('product.details', ['id' => 8]);
+});
+Route::get('freon_cold.html', function() {
+    return redirect()->route('product.details', ['id' => 7]);
+});
+Route::get('about_page.html', function() {
+    return redirect()->route('about.us');
+});
+
+Route::get('contact_page.html', function() {
+    return redirect()->route('contact.us');
+});
+
+Route::get('auh_hvac.html', function() {
+   return redirect()->route('contact.us');
+});
+
+Route::get('air_scroll_chiller.html', function() {
+       return redirect()->route('product.details', ['id' => 6]);
+});
+Route::get('air_screw_chiller.html', function() {
+    return redirect()->route('product.details', ['id' => 5]);
+});
+Route::get('services_page.html', function() {
+     return redirect()->route('about.us');
+});
+Route::get('index.html', function() {
+     return redirect()->route('home.index');
+});
+
+
+
+
 Route::get('/',[FrontendViewController::class,'Home'])->name('home.index');
 Route::get('about/us',[FrontendViewController::class,'AboutUs'])->name('about.us');
 Route::get('product',[FrontendViewController::class,'Product'])->name('product');
 Route::get('contact/us',[FrontendViewController::class,'ContactUs'])->name('contact.us');
-Route::get('product/details',[FrontendViewController::class,'ProductDetails'])->name('product.details');
+Route::get('photo-gallery',[FrontendViewController::class,'PhotoGallery'])->name('photo.gallery');
+Route::get('product/details/{id}',[FrontendViewController::class,'ProductDetails'])->name('product.details');
 
 
     //Slider Controller

@@ -12,7 +12,7 @@ class ContactUsController extends Controller
 {
     public function AddContactUs()
     {
-        $get_meta = ContactMeta::findOrFail(1);
+        $get_meta = ContactMeta::orderBy('id','DESC')->get();
         $get_contact = ContactUs::findOrFail(1);
         // dd($get_contact);
         return view('Backend.contact.add_contact',compact('get_meta','get_contact'));
@@ -21,7 +21,8 @@ class ContactUsController extends Controller
     public function AllContactUs()
     {
         $AllData = ContactUs::all();
-        return view('Backend.contact.all_contact',compact('AllData'));
+        $get_meta = ContactMeta::orderBy('id','DESC')->get();
+        return view('Backend.contact.all_contact',compact('AllData','get_meta'));
     }
 
     public function StoreContactUs(Request $request)
@@ -64,15 +65,23 @@ class ContactUsController extends Controller
 
     public function UpdateContactMeta(Request $request)
     {
-        $contact_id=$request->id;
-        $data= ContactMeta::findOrFail($contact_id);
-        $data->meta_title=$request->meta_title;
-        $data->meta_description=$request->meta_description;
-
-        $data->update();
-
+        $oldCheck = ContactMeta::where('page', $request->page)->first();
+        if ($oldCheck) {
+        $oldCheck->page=$request->page;
+        $oldCheck->meta_title=$request->meta_title;
+        $oldCheck->canonical=$request->canonical;
+        $oldCheck->meta_description=$request->meta_description;
+        $oldCheck->update();
+        }else{
+        $oldCheck= new ContactMeta();
+        $oldCheck->page=$request->page;
+        $oldCheck->meta_title=$request->meta_title;
+        $oldCheck->canonical=$request->canonical;
+        $oldCheck->meta_description=$request->meta_description;
+        $oldCheck->save();
+        }
         $notification= array(
-            'message'=>'Contact Meta Updated Successfully!',
+            'message'=>$oldCheck->page.'Meta save Successfully!',
             'alert-type' =>'success'
         );
         return redirect()->route('all.contact.us')->with($notification);

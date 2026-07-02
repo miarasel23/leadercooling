@@ -1,10 +1,21 @@
 @extends('Frontend.master')
+    @section('title')
+        {{ $find_product->meta_title }}
+    @endsection
+
+    @section('meta_description')
+        {{ $find_product->meta_description }}
+    @endsection
+
+    @section('canonical')
+        {{ $find_product->canonical }}
+    @endsection
 
 @section('body')
     <section class="pager-sec">
         <div class="container">
             <ul class="pager-info">
-                <li><a href="#" title="">Home</a></li>
+                <li><a href="{{route('home.index')}}" title="">Home</a></li>
                 <li><span>Product</span></li>
             </ul>
             <!--pager-info end-->
@@ -20,51 +31,20 @@
                         <div class="col-lg-9 col-md-9 pull-right">
                             <div class="service-single-details">
                                 <div class="service-single">
-                                    <h4>Air cooled scroll chiller</h4>
+                                    <h1>{{$find_product->product_name}}</h1>
                                     <div class="row col-md-12" style="margin-bottom: 20px">
 
                                         <div class="col-md-8" style="margin: 0 auto">
-                                            <img src="{{ asset('Frontend/images/resources/Product/Air Cooled Scroll Chiller.jpg') }}"
+                                            <img src="{{ asset('upload/product/'.$find_product->Product_Image) }}"
                                                 alt="" style="height: 250px; width: 100%" />
                                         </div>
                                     </div>
-                                    <h2>Air cooled scroll chiller</h2>
+                                    <!--<h2>{{$find_product->product_name}}</h2>-->
 
                                     <table class="table table-bordered">
                                         <tbody>
                                             <tr>
-                                                <td class="table_type_td">Condition:</td>
-                                                <td class="table_value_td">
-                                                    Water Inlet/Qutlet : 12 deg. C/ 7 deg. C.
-                                                </td>
-                                            </tr>
-                                            <tr>
-                                                <td class="table_type_td">Type:</td>
-                                                <td class="table_value_td">Air Cooled</td>
-                                            </tr>
-                                            <tr>
-                                                <td class="table_type_td">Place of Origin:</td>
-                                                <td class="table_value_td">Bangladesh</td>
-                                            </tr>
-                                            <tr>
-                                                <td class="table_type_td">Brand Name:</td>
-                                                <td class="table_value_td">Leader</td>
-                                            </tr>
-                                            <tr>
-                                                <td class="table_type_td">Capacity (TR):</td>
-                                                <td class="table_value_td">3~100TR</td>
-                                            </tr>
-                                            <tr>
-                                                <td class="table_type_td">Power:</td>
-                                                <td class="table_value_td">3PH~380/415V~50Hz</td>
-                                            </tr>
-                                            <tr>
-                                                <td class="table_type_td">Refrigerant:</td>
-                                                <td class="table_value_td">R22/R407C/R404A/R134a</td>
-                                            </tr>
-                                            <tr>
-                                                <td class="table_type_td">Warranty:</td>
-                                                <td class="table_value_td">1 year</td>
+                                                <td class="table_type_td">{!!$find_product->product_description!!}</td>
                                             </tr>
                                         </tbody>
                                     </table>

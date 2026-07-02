@@ -22,6 +22,7 @@
                 </div>
             </div>
         </div>
+        <h5>Contact us</h5>
         <!--end breadcrumb-->
         <div class="card">
             <div class="card-body">
@@ -54,6 +55,36 @@
                                 <th>Description</th>
                             </tr>
                         </tfoot>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+       <h5>Google meta</h5>
+        <div class="card">
+            <div class="card-body">
+                <div class="table-responsive">
+                    <table id="example" class="table table-striped table-bordered" style="width:100%">
+                        <thead>
+                            <tr>
+                                <th>SL</th>
+                                <th>Page</th>
+                                <th>Canonical</th>
+                                 <th>Meta Title</th>
+                                <th>Description</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach ($get_meta as $key=>$item)
+                                <tr>
+                                    <td>{{ $key + 1 }}</td>
+                                    <td>{{ $item->page }}</td>
+                                    <td>{{ $item->canonical }}</td>
+                                    <td>{{ $item->meta_title }}</td>
+                                    <td>{{ $item->meta_description }}</td>
+                                </tr>
+                            @endforeach
+                        </tbody>
                     </table>
                 </div>
             </div>

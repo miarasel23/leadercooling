@@ -29,7 +29,7 @@
 							<div class="col-lg-10">
 								<div class="card">
 									<div class="card-body">
-                                        <form id="myForm" method="post" action="{{route('update.about.meta')}}" enctype="multipart/form-data">
+                                        <form id="myForm" method="post" action="{{url('update/meta')}}" enctype="multipart/form-data">
                                             @csrf
 
                                             <input type="hidden" name="id" value="{{$aboutMeta->id}}">

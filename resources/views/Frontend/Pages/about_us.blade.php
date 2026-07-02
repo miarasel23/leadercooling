@@ -1,5 +1,17 @@
 @extends('Frontend.master')
+@if (!empty($meta))
+    @section('title')
+        {{ $meta->meta_title }}
+    @endsection
 
+    @section('meta_description')
+        {{ $meta->meta_description }}
+    @endsection
+
+    @section('canonical')
+        {{ $meta->canonical }}
+    @endsection
+@endif
 @section('body')
 
     <section class="pager-sec">

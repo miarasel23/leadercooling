@@ -21,12 +21,13 @@ class ProductController extends Controller
 
     public function StoreProduct(Request $request)
     {
-
         $data=new Product();
+        $data->canonical=$request->canonical;
+        $data->meta_title=$request->meta_title;
+        $data->meta_description=$request->meta_description;
         $data->product_name=$request->product_name;
         $data->product_description=$request->product_description;
         $data->product_multi_image=$request->product_multi_image ?? null;
-
         if($request->file('Product_Image'))
         {
             $file= $request->file('Product_Image');
@@ -58,6 +59,9 @@ class ProductController extends Controller
         $data= Product::findOrFail($product_id);
         $data->product_name=$request->product_name;
         $data->product_description=$request->product_description;
+        $data->canonical=$request->canonical;
+        $data->meta_title=$request->meta_title;
+        $data->meta_description=$request->meta_description;
         if($request->file('Product_Image'))
         {
             $file= $request->file('Product_Image');

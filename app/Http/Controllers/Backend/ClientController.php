@@ -12,7 +12,7 @@ class ClientController extends Controller
     public function AddClient()
     {
         
-        return view('Backend.client.add_client',compact('get_meta'));
+        return view('Backend.client.add_client');
     }
 
     public function AllClient()

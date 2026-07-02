@@ -89,6 +89,33 @@
                                             </div>
                                         </div>
 
+
+                                          <div class="row mb-3">
+                                            <div class="col-sm-3">
+                                                <h6 class="mb-0">Canonical</h6>
+                                            </div>
+                                            <div class="form-group col-sm-9 text-secondary">
+                                                <input type="text" class="form-control" name="canonical" value="{{ $edit_product->canonical }}" placeholder="Add Canonical"  />
+                                            </div>
+                                        </div>
+
+                                         <div class="row mb-3">
+                                            <div class="col-sm-3">
+                                                <h6 class="mb-0">Meta Title</h6>
+                                            </div>
+                                            <div class="form-group col-sm-9 text-secondary">
+                                                <input type="text" class="form-control" name="meta_title" value="{{ $edit_product->meta_title }}" placeholder="Add Meta Title" />
+                                            </div>
+                                        </div>
+										<div class="row mb-3">
+											<div class="col-sm-3">
+												<h6 class="mb-0">Meta Description</h6>
+											</div>
+											<div class="col-sm-9 text-secondary">
+												<textarea type="text" class="form-control" rows="10" name="meta_description" placeholder="Add Meta Description"> {{$edit_product->meta_description}}</textarea>
+											</div>
+										</div>
+
                                         <div class="row">
                                             <div class="col-sm-3"></div>
                                             <div class="col-sm-9 text-secondary">

@@ -13,6 +13,8 @@ return new class extends Migration
     {
         Schema::create('about_metas', function (Blueprint $table) {
             $table->id();
+            $table->string('page');
+            $table->string('canonical');
             $table->string('meta_title');
             $table->text('meta_description');
             $table->timestamps();

@@ -28,6 +28,23 @@
                                         enctype="multipart/form-data">
                                         @csrf
 
+                                         <div class="row mb-3">
+                                            <div class="col-sm-3">
+                                                <h6 class="mb-0">Title</h6>
+                                            </div>
+                                            <div class="form-group col-sm-9 text-secondary">
+                                                <input type="text" class="form-control" name="title" placeholder="Title"/>
+                                            </div>
+                                        </div>
+										<div class="row mb-3">
+											<div class="col-sm-3">
+												<h6 class="mb-0">Description</h6>
+											</div>
+											<div class="col-sm-9 text-secondary">
+												<textarea type="text" class="form-control" rows="10" name="description" placeholder="Description"></textarea>
+											</div>
+										</div>
+
                                         <div class="row mb-3">
                                             <div class="col-sm-3">
                                                 <h6 class="mb-0">Slider Image</h6>

@@ -15,6 +15,8 @@ class SliderController extends Controller
     public function SliderStore(Request $request)
     {
         $data=new Slider();
+        $data->title=$request->title;
+        $data->description=$request->description;
         if($request->file('slider_image'))
         {
             $file= $request->file('slider_image');
@@ -49,6 +51,8 @@ class SliderController extends Controller
         $slider_id=$request->id;
         $old_img=$request->old_image;
         $data= Slider::findOrFail($slider_id);
+        $data->title=$request->title;
+        $data->description=$request->description;
         if($request->file('slider_image'))
         {
             $file= $request->file('slider_image');
