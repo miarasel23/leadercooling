@@ -1,4 +1,5 @@
 @extends('Frontend.master')
+
 @if (!empty($meta))
     @section('title')
         {{ $meta->meta_title }}
@@ -12,54 +13,67 @@
         {{ $meta->canonical }}
     @endsection
 @endif
-@section('body')
-    <section class="pager-sec">
-        <div class="container">
-            <ul class="pager-info">
-                <li><a href="{{ route('home.index') }}" title="">Home</a></li>
-                <li><span>Product</span></li>
-            </ul>
-            <!--pager-info end-->
-        </div>
-    </section>
-    <!---pager-sec end-->
 
-    <div class="page-content p-0">
-        <section class="block tp-100 service-page">
-            <div class="container">
-                <div class="sec-title">
-                    <h2>Our Prouct</h2>
-                </div>
-                <!--sec-title end-->
-                <div class="servies_page">
-                    <!--tabs_list end-->
-                    <div class="servies_row active" id="cooling-services">
-                        <div class="row">
-                            @foreach ($all_product as $Item)
-                                <div class="col-lg-4 col-md-4 col-sm-6 col-xs-6 full_wdth">
-                                    <a href="{{ url('product/details/'.$Item->id) }}">
-                                        <div class="servies_details">
-                                            <div class="servies_img">
-                                                <img src="{{ asset('upload/product/'.$Item->Product_Image) }}"
-                                                    alt="Water Cooled Screw Chiller" title="Water Cooled Screw Chiller" />
-                                            </div>
-                                            <h2>
-                                                <a href="{{ url('product/details/'.$Item->id) }}"
-                                                    title="Water Cooled Screw Chiller">{{$Item->product_name}}</a>
-                                            </h2>
-                                        </div>
-                                    </a>
-                                    <!--servies_details end-->
-                                </div>
-                            @endforeach
+@section('meta_keywords', 'Cold room supplier near me, Cold room supplier in Bangladesh, Cold room manufacturer in Bangladesh, Solar Based Cold Room Supplier in Bangladesh, Customize cold room supplier in Bangladesh, Industrial cold storage design, Chiller room supplier in Bangladesh, Freezer Room Supplier in Bangladesh, Data logger based cold room Supplier in Bangladesh, Cold room for fish and meat, Cold room for fruits and vegetables, Mortuary Cold room supplier in Bangladesh, Pcm based Solar cold room supplier in Bangladesh, Cold room for food factories, Commercial refrigeration maintenance')
+
+
+@section('body')
+    <!-- Breadcrumb Header -->
+    <div class="bg-slate-100 border-b border-slate-200/80 py-4">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <nav class="flex text-sm font-medium text-slate-500">
+                <ol class="inline-flex items-center space-x-1 md:space-x-3">
+                    <li class="inline-flex items-center">
+                        <a href="{{ route('home.index') }}" class="hover:text-brand-600 transition-colors inline-flex items-center">
+                            <i class="fa-solid fa-house mr-2 text-xs"></i> Home
+                        </a>
+                    </li>
+                    <li>
+                        <div class="flex items-center">
+                            <i class="fa-solid fa-chevron-right text-[10px] mx-1 text-slate-400"></i>
+                            <span class="text-slate-800 font-semibold">Our Products</span>
+                        </div>
+                    </li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Products Catalog Section -->
+    <div class="bg-white py-16">
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16 space-y-4">
+                <span class="text-xs font-bold uppercase tracking-wider text-brand-600">Solutions Catalog</span>
+                <h2 class="text-3xl font-extrabold text-slate-900 sm:text-4xl">Our Premium Cooling Products</h2>
+                <div class="h-1.5 w-16 bg-brand-600 rounded-full mx-auto"></div>
+            </div>
+
+            <!-- Product Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                @foreach ($all_product as $Item)
+                    <div class="group bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition duration-500 border border-slate-100 flex flex-col justify-between">
+                        <!-- Product Image Link -->
+                        <a href="{{ url('product/details/'.$Item->id) }}" class="block overflow-hidden aspect-[4/3] relative bg-slate-50">
+                            <img src="{{ asset('upload/product/'.$Item->Product_Image) }}"
+                                 alt="{{ $Item->product_name }}" 
+                                 class="w-full h-full object-cover transform group-hover:scale-105 transition duration-500" />
+                            <div class="absolute inset-0 bg-slate-950/10 opacity-0 group-hover:opacity-100 transition duration-300"></div>
+                        </a>
+                        
+                        <!-- Product Text Area -->
+                        <div class="p-6 space-y-4 flex-grow flex flex-col justify-between">
+                            <h3 class="text-xl font-bold text-slate-900 group-hover:text-brand-600 transition-colors line-clamp-2">
+                                <a href="{{ url('product/details/'.$Item->id) }}">{{ $Item->product_name }}</a>
+                            </h3>
+                            
+                            <a href="{{ url('product/details/'.$Item->id) }}" 
+                               class="inline-flex items-center text-sm font-bold text-brand-600 hover:text-brand-700 transition-colors">
+                                View Technical Specifications <i class="fa-solid fa-arrow-right ml-2 text-xs"></i>
+                            </a>
                         </div>
                     </div>
-                    <!--servies_row end-->
-                    <!--servies_row end-->
-                </div>
-                <!--servies_page end-->
+                @endforeach
             </div>
         </section>
     </div>
-    <!--page-content end-->
 @endsection

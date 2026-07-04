@@ -42,24 +42,21 @@ class ContactUsController extends Controller
 
     public function AllContactInfo()
     {
-        return view('Backend.contact.all_contact_info');
+        $AllData = ContactInfo::latest()->get();
+        return view('Backend.contact.all_contact_info', compact('AllData'));
     }
 
     public function StoreContactInfo(Request $request)
     {
         $data = new ContactInfo();
         $data->user_name=$request->user_name;
-        $data->phone_number=$request->phone_number;
+        $data->phone_number=$request->phone_number ?? 'N/A';
         $data->email_address=$request->email_address;
         $data->question=$request->question;
 
         $data->save();
 
-        $notification= array(
-            'message'=>'Contact Info Inserted Successfully !',
-            'alert-type' =>'success'
-        );
-        return redirect()->route('all.contact.info')->with($notification);
+        return redirect()->back()->with('success', 'Our team will be in contact with you.');
 
     }
 

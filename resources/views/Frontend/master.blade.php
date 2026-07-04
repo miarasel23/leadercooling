@@ -7,6 +7,7 @@
     <meta name="author" content="shakib@reflexit.com.bd" />
     <title>@yield('title')</title>
     <meta name="description" content="@yield('meta_description')" />
+    <meta name="keywords" content="@yield('meta_keywords')" />
     <link rel="canonical" href="@yield('canonical')" />
     <link rel="icon" href="{{asset('Frontend/images/favicon_new.png')}}" />
     

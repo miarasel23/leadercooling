@@ -53,7 +53,8 @@ class FrontendViewController extends Controller
             if ($file->isDir()) continue;
 
             $ext = strtolower($file->getExtension());
-            $relativePath = str_replace(public_path() . '/', '', $file->getPathname());
+            $relativePath = str_replace(public_path() . DIRECTORY_SEPARATOR, '', $file->getPathname());
+            $relativePath = str_replace('\\', '/', $relativePath);
 
             $photos[] = [
                 'path' => $relativePath,

@@ -34,7 +34,7 @@
             <!-- Logo -->
             <div class="flex-shrink-0 flex items-center">
                 <a href="{{ route('home.index') }}">
-                    <img class="h-20 w-auto object-contain" src="{{ asset('Frontend/images/logo2.png') }}" alt="Leader Cooling Logo" />
+                    <img class="h-28 w-auto object-contain" src="{{ asset('Frontend/images/logo2.png') }}" alt="Leader Cooling Logo" />
                 </a>
             </div>
 
@@ -89,7 +89,7 @@
         <!-- Panel -->
         <div x-show="mobileMenuOpen" x-transition:enter="transition ease-in-out duration-300 transform" x-transition:enter-start="-translate-x-full" x-transition:enter-end="translate-x-0" x-transition:leave="transition ease-in-out duration-300 transform" x-transition:leave-start="translate-x-0" x-transition:leave-end="-translate-x-full" class="relative max-w-xs w-full bg-white shadow-xl flex flex-col pb-12 overflow-y-auto">
             <div class="px-4 pt-5 pb-2 flex justify-between items-center">
-                <img class="h-14 w-auto object-contain" src="{{ asset('Frontend/images/logo2.png') }}" alt="Logo" />
+                <img class="h-18 w-auto object-contain" src="{{ asset('Frontend/images/logo2.png') }}" alt="Logo" />
                 <button @click="mobileMenuOpen = false" class="-mr-2 p-2 rounded-md inline-flex items-center justify-center text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none">
                     <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" /></svg>
                 </button>
