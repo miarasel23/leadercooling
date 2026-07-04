@@ -38,15 +38,15 @@
                 
                 <!-- Text Content -->
                 @if (!empty($Item->title) && !empty($Item->description))
-                    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full z-10">
-                        <div class="max-w-2xl bg-white/95 backdrop-blur-md p-6 sm:p-10 rounded-2xl shadow-2xl transform transition-all">
+                    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full z-10 md:pb-0 mb-[20%] md:mb-0">
+                        <div class="max-w-2xl bg-transparent p-6 sm:p-10 rounded-2xl transform transition-all">
                             <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-brand-100 text-brand-800 mb-4">
                                 Premium Cooling Solution
                             </span>
-                            <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-950 mb-4 leading-tight">
+                            <h2 class="text-2xl sm:text-4xl font-extrabold text-white mb-4 leading-tight">
                                 {{ $Item->title }}
                             </h2>
-                            <p class="text-sm sm:text-lg text-slate-600 leading-relaxed">
+                           <p class="text-sm sm:text-lg text-white leading-relaxed pb-[10%] md:pb-0 mb-[20%] md:mb-0 line-clamp-3 md:line-clamp-none">
                                 {{ $Item->description }}
                             </p>
                         </div>

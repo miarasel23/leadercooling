@@ -34,7 +34,7 @@
             <!-- Logo -->
             <div class="flex-shrink-0 flex items-center">
                 <a href="{{ route('home.index') }}">
-                    <img class="h-28 w-auto object-contain" src="{{ asset('Frontend/images/logo2.png') }}" alt="Leader Cooling Logo" />
+                    <img class="h-20 w-auto object-contain" src="{{ asset('Frontend/images/logo2.png') }}" alt="Leader Cooling Logo" />
                 </a>
             </div>
 
@@ -51,7 +51,7 @@
             <!-- Actions (Desktop Phone Dropdown & CTA) -->
             <div class="hidden lg:flex items-center space-x-4">
                 <div class="relative">
-                    <button @click="phoneDropdownOpen = !phoneDropdownOpen" @click.away="phoneDropdownOpen = false" class="inline-flex items-center bg-gray-100 hover:bg-gray-200 text-gray-800 px-4 py-2 rounded-md text-sm font-semibold transition-colors">
+                    <button @click="phoneDropdownOpen = !phoneDropdownOpen" @click.away="phoneDropdownOpen = false" class="inline-flex items-center whitespace-nowrap bg-gray-100 hover:bg-gray-200 text-gray-800 px-4 py-2 rounded-md text-sm font-semibold transition-colors">
                         <i class="fa-solid fa-phone mr-2 text-brand-600"></i> Call Support
                         <svg class="ml-2 h-4 w-4 text-gray-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
                     </button>
@@ -68,9 +68,6 @@
 
             <!-- Mobile Menu Toggle & Phone -->
             <div class="flex items-center lg:hidden space-x-4">
-                <a href="tel:01817339545" class="p-2 text-gray-500 hover:text-brand-600 transition-colors">
-                    <i class="fa-solid fa-phone text-xl"></i>
-                </a>
                 <button @click="mobileMenuOpen = !mobileMenuOpen" class="text-gray-500 hover:text-brand-600 focus:outline-none p-2" aria-label="Toggle menu">
                     <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path x-show="!mobileMenuOpen" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />

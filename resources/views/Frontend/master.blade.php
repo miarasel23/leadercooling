@@ -65,6 +65,13 @@
             <i class="fa-solid fa-arrow-up"></i>
         </button>
     </div>
+    <!-- WhatsApp Floating Button -->
+    <div style="position: fixed; bottom: 90px; right: 30px; z-index: 9999; display: flex; align-items: center; justify-content: center;">
+        <a href="https://wa.me/8801711703279" target="_blank" style="background-color: #25D366; width: 60px; height: 60px; border-radius: 50%; box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1); display: flex; align-items: center; justify-content: center; position: relative; text-decoration: none;">
+            <span class="animate-ping" style="position: absolute; width: 100%; height: 100%; border-radius: 50%; background-color: #25D366; opacity: 0.75;"></span>
+            <i class="fa-brands fa-whatsapp text-white" style="font-size: 35px; color: white; position: relative; z-index: 10;"></i>
+        </a>
+    </div>
 
   </body>
 </html>
