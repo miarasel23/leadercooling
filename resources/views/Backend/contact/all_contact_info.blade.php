@@ -41,7 +41,7 @@
                                     <td>{{ $item->email_address }}</td>
                                     <td>{{ $item->question }}</td>
                                     <td>
-                                        <a href="{{ route('delete.contact.us',$item->id) }}" class="btn btn-danger" id="delete">Delete</a>
+                                        <a href="{{ route('delete.contact.info',$item->id) }}" class="btn btn-danger" id="delete">Delete</a>
                                     </td>
                                 </tr>
                             @endforeach

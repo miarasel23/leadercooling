@@ -125,6 +125,7 @@ Route::get('product/details/{id}',[FrontendViewController::class,'ProductDetails
 
         Route::post('store/contact/info', 'StoreContactInfo')->name('store.contact.info');
         Route::get('all/contact/info', 'AllContactInfo')->name('all.contact.info');
+        Route::get('delete/contact/info/{id}', 'DeleteContactInfo')->name('delete.contact.info');
         Route::get('all/contact/us', 'AllContactUs')->name('all.contact.us');
         Route::get('edit/contact/us', 'EditContactUs')->name('edit.contact.us');
         Route::get('update/contact/us', 'UpdateContactUs')->name('update.contact.us');

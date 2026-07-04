@@ -12,10 +12,10 @@
     <!--navigation-->
     <ul class="metismenu" id="menu">
         <li>
-            <a href="{{ route('admin.dashboard') }}">
-                <div class="parent-icon"><i class='bx bx-cookie'></i>
+            <a href="{{ route('all.contact.info') }}">
+                <div class="parent-icon"><i class='bx bx-list-ul'></i>
                 </div>
-                <div class="menu-title">Dashboard</div>
+                <div class="menu-title">Lead Collection</div>
             </a>
         </li>
 

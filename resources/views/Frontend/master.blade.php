@@ -38,6 +38,17 @@
 
     <!-- Tailwind CSS & Vite Scripts -->
     @vite(['resources/css/app.css', 'resources/js/app.js'])
+
+    <!-- Fancybox CSS & JS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", function() {
+        Fancybox.bind("[data-fancybox]", {
+          // Custom options can go here
+        });
+      });
+    </script>
   </head>
 
   <body class="font-sans antialiased text-gray-800 bg-gray-50 flex flex-col min-h-screen">

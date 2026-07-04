@@ -145,11 +145,11 @@
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
                 @foreach ($product as $Item)
                     <div class="group relative bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col">
-                        <div class="aspect-video bg-gray-100 overflow-hidden relative">
+                        <a href="{{ asset('upload/product/' . $Item->Product_Image) }}" data-fancybox="products" data-caption="{{ $Item->product_name }}" class="aspect-video bg-gray-100 overflow-hidden relative block cursor-pointer">
                             <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" 
                                  src="{{ asset('upload/product/' . $Item->Product_Image) }}" 
                                  alt="{{ $Item->product_name }}" />
-                        </div>
+                        </a>
                         <div class="p-6 flex-grow flex flex-col justify-between">
                             <h3 class="text-lg font-bold text-gray-900 group-hover:text-brand-600 transition-colors mb-4">
                                 {{ $Item->product_name }}
@@ -179,7 +179,7 @@
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
                 @foreach ($files as $item)
                     <a href="{{ asset('Frontend/PhotoGellary/HomePage/' . $item) }}" 
-                       data-lightbox="gallery" 
+                       data-fancybox="gallery" 
                        class="group block relative aspect-square bg-gray-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300">
                         <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" 
                              src="{{ asset('Frontend/PhotoGellary/HomePage/' . $item) }}" 

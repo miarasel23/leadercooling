@@ -53,11 +53,17 @@
                 @foreach ($all_product as $Item)
                     <div class="group bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition duration-500 border border-slate-100 flex flex-col justify-between">
                         <!-- Product Image Link -->
-                        <a href="{{ url('product/details/'.$Item->id) }}" class="block overflow-hidden aspect-[4/3] relative bg-slate-50">
+                        <a href="{{ asset('upload/product/'.$Item->Product_Image) }}" data-fancybox="products" data-caption="{{ $Item->product_name }}" class="block overflow-hidden aspect-[4/3] relative bg-slate-50 cursor-pointer">
                             <img src="{{ asset('upload/product/'.$Item->Product_Image) }}"
                                  alt="{{ $Item->product_name }}" 
                                  class="w-full h-full object-cover transform group-hover:scale-105 transition duration-500" />
-                            <div class="absolute inset-0 bg-slate-950/10 opacity-0 group-hover:opacity-100 transition duration-300"></div>
+                            <div class="absolute inset-0 bg-slate-950/10 opacity-0 group-hover:opacity-100 transition duration-300">
+                                <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                                    <span class="bg-white/90 text-slate-900 rounded-full p-3 shadow-lg">
+                                        <i class="fa-solid fa-magnifying-glass-plus"></i>
+                                    </span>
+                                </div>
+                            </div>
                         </a>
                         
                         <!-- Product Text Area -->

@@ -99,4 +99,15 @@ class ContactUsController extends Controller
         );
         return redirect()->route('all.contact.us')->with($notification);
     }
+    public function DeleteContactInfo($id)
+    {
+        $contact = ContactInfo::findOrFail($id);
+        $contact->delete();
+
+        $notification= array(
+            'message'=>'Lead Deleted Successfully!',
+            'alert-type' =>'success'
+        );
+        return redirect()->back()->with($notification);
+    }
 }
